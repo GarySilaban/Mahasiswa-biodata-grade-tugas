@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hitung Nilai</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<script src="script_grade.js"></script>
+
+<header>
+  <div><nav>
+    <a href="index.html">Halaman Biodata</a>
+    <a href="grade.html">Halaman Grade</a>
+  </nav></div>
+</header>
+
+<div class="container">
+  <div class="card">
+    <h3>Hitung Grade Akademik</h3>
+    <select id="course" >
+        <option value="Mata Kuliah">Pilih Mata Kuliah</option>
+      <option value="Pemrograman Web">Pemrograman Web</option>
+      <option value="Jaringan Komputer">Jaringan Komputer</option>
+      <option value="Algoritma">Algoritma</option>
+      <option value="Basis Data">Basis Data</option>
+    </select>
+
+    <input type="number" id="tugas" placeholder="Nilai Tugas (0-100)">
+    <input type="number" id="kuis" placeholder="Nilai Kuis (0-100)">
+    <input type="number" id="uts" placeholder="Nilai UTS (0-100)">
+    <input type="number" id="uas" placeholder="Nilai UAS (0-100)">
+    <input type="number" id="absen" placeholder="Nilai Absensi (0-100)">
+
+    <button onclick="calculateGrade()">Hitung</button>
+
+    <div class="result" id="finalScore"></div>
+    <div class="result" id="letterGrade"></div>
+  </div>
+</div>
+<div ><nav>
+    <a href="index.html" id="gradeBtn"  >Halaman Grade</a>
+    <style> #gradeBtn {
+  position: static;      
+  background: #2c3e50;  
+  color: white;
+  padding: 8px 12px;    
+  border-radius: 5px;
+  font-size: 14px;     
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+#gradeBtn:hover {
+  opacity: 0.8;
+}</style>
+  </nav></div>
+
+
+</body>
+</html>

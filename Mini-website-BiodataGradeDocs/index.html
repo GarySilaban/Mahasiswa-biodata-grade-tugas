@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biodata</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script src="script.js"></script>
+
+<header>
+  <div><nav>
+    <a href="index.html">Halaman Biodata</a>
+    <a href="grade.html">Halaman Grade</a>
+  </nav></div>
+</header>
+
+<div class="container">
+  <div class="profile">
+    
+      <img id="profilePic" src="assets/fotogary.jpeg" alt="Foto Profile">
+      <p id="nama">Nama: Gary Patar Immanuel Silaban</p>
+      <div class="bio-info">
+        <p id="nim">NIM: 202431165</p>
+        <p id="gender">Jenis Kelamin: Laki-laki</p>
+        <p id="Jurusan">Program Studi: Teknik Informatika</p>
+      </div>
+  </div>
+
+  <div class="form-section">
+    <h3>Ubah Profil</h3>
+    <input type="text" id="inputName" placeholder="Nama Lengkap">
+    <input type="text" id="inputNIM" placeholder="NIM">
+    <select id="inputGender">
+      <option value="Laki-laki">Laki-laki</option>
+      <option value="Perempuan">Perempuan</option>
+    </select>
+    <input type="text" id="inputStudy" placeholder="Program Studi">
+    <button onclick="updateProfile()">Simpan Perubahan</button>
+  </div>
+
+  <div class="topics">
+    <h3>Hobi</h3>
+    <p>Main game, main gitar, dengar musik, tidur</p>
+  </div>
+
+  <div class="topics">
+    <h3>Keahlian</h3>
+    <p>HTML, CSS, C++, C#, main musik terutama gitar</p>
+  </div>
+
+  <div class="topics">
+    <h3>Cita-cita</h3>
+    <p>Jadi developer sultan yang deploy sekali, langsung kaya.</p>
+  </div>
+</div>
+ 
+
+    
+ <div ><nav>
+    <a href="grade.html" id="gradeBtn"  >Halaman Grade</a>
+    <style> #gradeBtn {
+  position: static;      
+  background: #2c3e50;  
+  color: white;
+  padding: 8px 12px;    
+  border-radius: 5px;
+  font-size: 14px;     
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+#gradeBtn:hover {
+  opacity: 0.8;
+}</style>
+  </nav></div>
+
+</body>
+
+</html>
